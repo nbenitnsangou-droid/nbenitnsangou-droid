@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bonjour, je suis Bénit Divin NSANGOU
 
-<!--
-**nbenitnsangou-droid/nbenitnsangou-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Apprenant autodidacte en **administration systèmes, réseaux et cybersécurité**, en préparation de la certification **CCNA (mars 2027)**, avec une double compétence en **automatisation IA**.
 
-Here are some ideas to get you started:
+## Compétences & Socle technique
+- **Réseaux :** Modèle OSI, TCP/IP, adressage, VLAN, routage (labs en cours de structuration).
+- **Systèmes & Sécurité :** Bases Linux / Kali Linux (utilisateurs, groupes, permissions), documentation de labs.
+- **IA & Automatisation :** Automatisation de tâches, création de skills et workflows structurés.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Dépôts à venir (preuves pratiques)
+- `ccna-networking-labs` — Topologies, VLAN, routage et notes de configuration.
+- `linux-kali-admin` — Gestion des droits, commandes clés et comptes-rendus de labs.
+- `ai-automation-skills` — Scripts, workflows et skills réutilisables.
+
+## Contact
+- **Localisation :** Brazzaville, République du Congo
+- **E-mail :** benitnsangou-it@protonmail.com
